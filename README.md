@@ -33,12 +33,12 @@ A role-based security model that keeps confidential case records visible only to
 
 | Item | Details |
 |---|---|
-| Project | 13: Role-Based Access Control and ACL Security |
+| Project | Role-Based Access Control and ACL Security |
 | Category | Security |
 | Level | Advanced |
 | Platform | ServiceNow Personal Developer Instance (PDI) |
-| Author | YOUR NAME |
-| ServiceNow release | YOUR RELEASE |
+| Author | Swetha |
+| ServiceNow release |Australia|
 | Repository | `servicenow-project-13-acl-security-framework` |
 
 ## Business problem
@@ -301,10 +301,6 @@ These tasks can also be created as GitHub Issues.
 - Admin override applies to ACLs by default
 - Before-query rule shown only limits interactive sessions; ACLs protect APIs
 
-### Future work
 
-Start only after all MVP tests pass. Add one improvement that addresses a limitation below.
 
-## Disclaimer
 
-This is an academic learning project built from course starter material in a ServiceNow PDI. It is not a production or client deployment. ServiceNow is a trademark of ServiceNow, Inc.
